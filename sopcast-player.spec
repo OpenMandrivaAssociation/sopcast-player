@@ -11,6 +11,7 @@ License:	GPLv2+
 Group:		Video
 Url:		https://code.google.com/p/sopcast-player/
 Source0:	http://sopcast-player.googlecode.com/files/%{name}-%{version}.tar.gz
+BuildRequires:	make
 BuildRequires:	python2-setuptools
 BuildRequires:	gettext
 BuildRequires:	vlc-devel
