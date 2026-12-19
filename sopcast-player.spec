@@ -6,7 +6,7 @@
 Summary:	A GUI front-end to SopCast
 Name:		sopcast-player
 Version:	0.8.5
-Release:	4
+Release:	5
 License:	GPLv2+
 Group:		Video
 Url:		https://code.google.com/p/sopcast-player/
